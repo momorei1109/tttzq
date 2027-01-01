@@ -53,11 +53,11 @@ omnic-core-engine/
 
 | 模块 | 文件 | Hash |
 |---|---|---|
-| `diag` | `dist/engine/diag.min.js` | `e333e492` |
-| `uifold` | `dist/engine/ui-fold.min.js` | `bbffc689` |
-| `hazard` | `dist/engine/hazard.min.js` | `60632176` |
+| `diag` | `dist/engine/diag.min.js` | `8ac26604` |
+| `uifold` | `dist/engine/ui-fold.min.js` | `36528ffb` |
+| `hazard` | `dist/engine/hazard.min.js` | `41b1b86f` |
 | `eg` | `dist/engine/event-gate.min.js` | `7d44cb8c` |
-| `panel` | `dist/engine/panel.min.js` | `08a479c5` |
+| `panel` | `dist/engine/panel.min.js` | `8c271dd9` |
 
 ## 本版重点（v6.5.1 正式版）
 
