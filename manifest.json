@@ -1,0 +1,17 @@
+{
+  "display_name": "智械核芯 · 星仪重铸引擎 · 黑白灰",
+  "loading_order": 90,
+  "requires": [],
+  "optional": [],
+  "js": "dist/core.min.js",
+  "author": "KenTkymms",
+  "version": "6.5.1-bw",
+  "homePage": "https://github.com/KenTkymms/omnic-core-engine",
+  "auto_update": false,
+  "hooks": {
+    "disable": "onDisable",
+    "delete": "onDisable",
+    "enable": "onEnable",
+    "clean": "onClean"
+  }
+}
